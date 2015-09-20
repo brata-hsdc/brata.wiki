@@ -10,7 +10,7 @@ This is a place to collect references (links) to useful project design documents
 Specifications
 ==============
 
-* Functional Specification ([in-development](../../blob/functional_spec_issue96/transition/functional_spec.md))
+* Functional Specification ([in-development](../blob/functional_spec_issue96/transition/functional_spec.md))
 
 Interface Control Documents (ICDs)
 ==================================
