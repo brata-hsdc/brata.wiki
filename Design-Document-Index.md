@@ -15,4 +15,4 @@ Specifications
 Interface Control Documents (ICDs)
 ==================================
 
-* Master Server Message Summary ([in-development](../../../brata.masterserver/blob/first_rest_thread_issue13/transition/ms_message_summary.md))
+* Master Server Message Summary ([in-development](../../brata.masterserver/blob/first_rest_thread_issue13/transition/ms_message_summary.md))
