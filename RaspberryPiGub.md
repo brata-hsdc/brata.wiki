@@ -21,7 +21,7 @@ EW-7811Un: http://spin.atomicobject.com/2013/04/22/raspberry-pi-wireless-communi
 
 # Known Conflicts #
 
-  * **HMB challenge station** and **CTS challenge station** cannot coexist on the same device due to hardware limitations. The HMB uses a Pibrella whereas the CTS uses a Adafruit RGB Positive 16x2 LCD+keypad.
+  * **HMB challenge station** and **CTS challenge station** cannot coexist on the same device due to hardware limitations. The HMB uses a Pibrella whereas the CTS uses an Adafruit RGB Positive 16x2 LCD+keypad.
 
 
 # Hardware Configuration #
