@@ -29,9 +29,11 @@ EW-7811Un: http://spin.atomicobject.com/2013/04/22/raspberry-pi-wireless-communi
   * Dock station: [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
   * Other stations: [Raspberry Pi 1 Model B+](http://www.raspberrypi.org/products/model-b-plus/)
 
-## Dock Station
+%%BEGIN\_SECTION%% DockStation
 
   * 1920x1080 (or larger) monitor
+
+%%END\_SECTION%% DockStation
 
 %%BEGIN\_SECTION%% HmbStation
 
