@@ -3,6 +3,7 @@
 This documents the ground-up build (GUB) procedure for setting up a Raspberry Pi device in one or more of the following configurations:
   * Master Server (MS)
   * Challenge station
+    * Dock challenge station (new)
     * HMB challenge station
     * CTS challenge station
 
@@ -25,7 +26,12 @@ EW-7811Un: http://spin.atomicobject.com/2013/04/22/raspberry-pi-wireless-communi
 
 # Hardware Configuration #
 
-  * [Raspberry Pi Model B](http://www.raspberrypi.org/products/model-b/)
+  * Dock station: [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+  * Other stations: [Raspberry Pi 1 Model B+](http://www.raspberrypi.org/products/model-b-plus/)
+
+## Dock Station
+
+  * 1920x1080 (or larger) monitor
 
 %%BEGIN\_SECTION%% HmbStation
 
@@ -450,6 +456,10 @@ $ sudo raspi-config<br>
   * Expand filesystem
   * Enable Boot to Desktop/Scratch
   * Desktop log in as user 'pi' at the graphical desktop
+  * Internationalization - Locale:  select `en-us.utf8`
+  * Advanced (needed for Dock Station)
+    * Overscan - Disable
+    * GPU Memory - 128
 
 
 # Install Packages #
