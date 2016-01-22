@@ -818,6 +818,62 @@ This fixed the Local Area Connection IP address to $NIC\_IP\_ADDR.
 Thanks to the xrdp package optionally installed above, the developer can RDP from the laptop at $NIC\_IP\_ADDR to the device at $PI\_IP\_ADDR with a full GUI desktop available to him/her.
 
 
+# Disable Screen Blanking #
+
+The Dock competition station uses a standard HD display attached to the HDMI port.  Since there will be no easily accessible keyboard or mouse, the automatic screen saver and power saving features need to be turned off so the display will stay lit.
+
+Follow these instructions:
+
+## Edit `/etc/kbd/config`
+```
+sudo nano /etc/kbd/config
+```
+change
+```
+BLANK_TIME=30
+```
+to
+```
+BLANK_TIME=0
+```
+
+## Edit `/etc/X11/xinit/xinitrc`
+```
+sudo nano /etc/X11/xinit/xinitrc
+```
+After the first line, add these three lines:
+```
+xset s off
+xset -dpms
+xset s noblank
+```
+
+## Edit `/etc/lightdm/lightdm.conf`
+```
+sudo nano /etc/lightdm/lightdm.conf
+```
+In the `[SeatDefaults]` section, uncomment the **xserver-command** line and edit it to say:
+```
+xserver-command=X -s 0 -dpms
+```
+
+## Edit `/etc/xdg/lxsession/LXDE/autostart`
+```
+sudo nano /etc/xdg/lxsession/LXDE/autostart`
+```
+Comment out the **xscreensaver** line:
+```
+# @xscreensaver -no-splash
+```
+Add the following three lines
+```
+@xset s off
+@xset -dpms
+@xset s noblank
+```
+
+
+
 # Download Source Code #
 
 For ease of development, a standard directory structure is assumed for development. In the case of the Station, there is no installation, so the steps above assume code from the Git repository was placed in a specific location.
