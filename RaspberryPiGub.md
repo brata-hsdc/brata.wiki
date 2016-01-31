@@ -873,6 +873,25 @@ Add the following three lines
 ```
 
 
+# Sync with a Time Server (using ntp) #
+
+If your Pi does not seem to be getting the correct time when booting up from powered off, you can manually sync the time with an Internet time source.
+
+First, install the **ntpdate** package if it is not already installed
+
+```
+sudo apt-get install ntpdate
+```
+
+Then, run the following command to set the time and date:
+
+```
+sudo ntpdate -u pool.ntp.org
+```
+
+[TODO:  Add an explanation for how to always sync on power up, if it is not happening automatically.]
+
+
 
 # Download Source Code #
 
